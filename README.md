@@ -158,7 +158,11 @@ public class SoftwareEngineer {
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chetanshetty21&bg_color=0d1117&color=00b4d8&line=0077b6&point=ffffff&area=true&hide_border=true"/>
+<a href="https://github.com/chetanshetty21">
+  <img width="98%"
+       src="https://github-readme-activity-graph.vercel.app/graph?username=chetanshetty21&theme=tokyo-night&hide_border=true&area=true"
+       alt="GitHub Contribution Activity"/>
+</a>
 
 </div>
 
@@ -212,6 +216,13 @@ public class SoftwareEngineer {
 
 <a href="https://github.com/chetanshetty21">
   <img src="https://img.shields.io/badge/Explore_My_GitHub-0077B6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</br>
+<a href="https://chetanshetty21.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-0077B6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://chetanshetty21.github.io/Chetan_S_V_Resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-Download_CV-8B5CF6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
 
 </div>
