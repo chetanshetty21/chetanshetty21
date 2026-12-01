@@ -72,7 +72,7 @@
 
 > Build for reliability. Design for scalability. Code for maintainability.
 
-<img width="280" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif"/>
+
 
 </div>
 
