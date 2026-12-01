@@ -138,7 +138,6 @@ public class SoftwareEngineer {
 
 ## 📚 Continuous Learning
 
-<img align="right" width="230" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif"/>
 
 - Advanced Java Concurrency
 - Low-Level Design (LLD)
