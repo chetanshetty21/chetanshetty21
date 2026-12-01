@@ -32,12 +32,11 @@ and scalable software architecture.
 - Apache Kafka
 - Performance Optimization
 
-## GitHub Statistics
+## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chetanshetty21&show_icons=true&theme=github_dark)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chetanshetty21&theme=github-dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chetanshetty21&layout=compact&theme=github_dark)
-
+![GitHub Streak](https://streak-stats.demolab.com/?user=chetanshetty21&theme=github-dark)
 ---
 
 Building scalable, maintainable and reliable software.
